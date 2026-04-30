@@ -14,12 +14,10 @@ SKILLS_DIR="${HOME}/.claude/skills"
 SOURCE_DIR=""
 CLEANUP_DIR=""
 
-# Detect: are we running from a clone or via curl pipe?
-if [ -d "$(dirname "${BASH_SOURCE[0]:-}" 2>/dev/null)/skills" ]; then
-  # Local invocation — use the script's own directory
+# Detect: local clone vs curl pipe. BASH_SOURCE is empty when piped from stdin.
+if [ -n "${BASH_SOURCE[0]:-}" ] && [ -d "$(dirname "${BASH_SOURCE[0]}")/skills" ]; then
   SOURCE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 else
-  # curl-pipe invocation — clone to a tempdir
   CLEANUP_DIR="$(mktemp -d)"
   echo "→ Cloning $REPO"
   git clone --depth 1 --quiet "$REPO" "$CLEANUP_DIR"
