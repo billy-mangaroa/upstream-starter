@@ -9,7 +9,7 @@ Built by [@billylewis](https://github.com/billylewis) — solo operator running 
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/billylewis/upstream-starter/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/billy-mangaroa/upstream-starter/master/install.sh | bash
 ```
 
 That's it. Restart Claude Code, and the three skills are available globally.
@@ -17,7 +17,7 @@ That's it. Restart Claude Code, and the three skills are available globally.
 If you'd rather inspect the script first (smart):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/billylewis/upstream-starter/main/install.sh
+curl -fsSL https://raw.githubusercontent.com/billy-mangaroa/upstream-starter/master/install.sh
 ```
 
 ---

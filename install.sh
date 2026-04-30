@@ -2,14 +2,14 @@
 # Upstream Starter — install Claude Code skills into ~/.claude/skills/
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/billylewis/upstream-starter/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/billy-mangaroa/upstream-starter/master/install.sh | bash
 #
 # Or, if you cloned the repo and are running locally:
 #   ./install.sh
 
 set -euo pipefail
 
-REPO="https://github.com/billylewis/upstream-starter.git"
+REPO="https://github.com/billy-mangaroa/upstream-starter.git"
 SKILLS_DIR="${HOME}/.claude/skills"
 SOURCE_DIR=""
 CLEANUP_DIR=""
